@@ -1,1 +1,1 @@
-https://www.figma.com/make/vPnfmOT9umwD1b1NgLnN6j/%D0%A1%D0%B0%D0%B9%D1%82-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%B5?p=f
+https://www.figma.com/proto/SfKnRME9BQsAlBaIZN2id8/WebGuitar?node-id=10-19&p=f&t=guFrkFp5B0GsMkJA-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1
